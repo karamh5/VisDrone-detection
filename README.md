@@ -1,9 +1,9 @@
 <p align="center"><img src="assets/banner.svg" alt="VISDRONE" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-5aa9ff?style=for-the-badge&logo=python&logoColor=0b0d10&labelColor=14181d" alt="Python">
-  <img src="https://img.shields.io/badge/YOLO-5aa9ff?style=for-the-badge&logo=ultralytics&logoColor=0b0d10&labelColor=14181d" alt="YOLO">
-  <img src="https://img.shields.io/badge/PyTorch-5aa9ff?style=for-the-badge&logo=pytorch&logoColor=0b0d10&labelColor=14181d" alt="PyTorch">
+  <img src="https://img.shields.io/badge/Python-5aa9ff?style=for-the-badge&logo=python&logoColor=white&labelColor=14181d" alt="Python">
+  <img src="https://img.shields.io/badge/YOLO-5aa9ff?style=for-the-badge&logo=ultralytics&logoColor=white&labelColor=14181d" alt="YOLO">
+  <img src="https://img.shields.io/badge/PyTorch-5aa9ff?style=for-the-badge&logo=pytorch&logoColor=white&labelColor=14181d" alt="PyTorch">
 </p>
 
 <h3 align="center">Training dynamics, controlled experiments and a YOLO11 versus YOLOv8 comparison on VisDrone-DET.</h3>
