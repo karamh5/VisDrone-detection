@@ -1,4 +1,14 @@
-# YOLO11 on VisDrone-DET: training dynamics, controlled experiments and multi-version comparison
+<p align="center"><img src="assets/banner.svg" alt="VISDRONE" width="100%"></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-5aa9ff?style=for-the-badge&logo=python&logoColor=0b0d10&labelColor=14181d" alt="Python">
+  <img src="https://img.shields.io/badge/YOLO-5aa9ff?style=for-the-badge&logo=ultralytics&logoColor=0b0d10&labelColor=14181d" alt="YOLO">
+  <img src="https://img.shields.io/badge/PyTorch-5aa9ff?style=for-the-badge&logo=pytorch&logoColor=0b0d10&labelColor=14181d" alt="PyTorch">
+</p>
+
+<h3 align="center">Training dynamics, controlled experiments and a YOLO11 versus YOLOv8 comparison on VisDrone-DET.</h3>
+
+<p align="center"><img src="figures/comparison.png" alt="Results overview" width="80%"></p>
 
 This repo trains a modern YOLO detector on VisDrone-DET (small, dense, real-world drone objects), analyses its loss curves, runs a controlled experiment and a regularisation improvement cycle, and compares YOLO11 against YOLOv8.
 
